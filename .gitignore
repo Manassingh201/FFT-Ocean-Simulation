@@ -1,0 +1,42 @@
+# ===== Build directories =====
+build/
+build-debug/
+build-release/
+out/
+bin/
+obj/
+
+# ===== CMake =====
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# ===== vcpkg =====
+vcpkg/
+vcpkg_installed/
+.vcpkg-root
+
+# ===== Visual Studio =====
+.vs/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.pdb
+*.ilk
+
+# ===== Compiled binaries =====
+*.exe
+*.dll
+*.lib
+*.a
+*.o
+
+# ===== Logs & temp =====
+*.log
+*.tmp
+
+# ===== OS files =====
+.DS_Store
+Thumbs.db
